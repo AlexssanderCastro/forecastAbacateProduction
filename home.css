@@ -1,0 +1,57 @@
+:root {
+    --ajoc-primary-color: #27ae60;
+    --ajoc-secondary-color: #2ecc71;
+    --ajcent-color: #e67e22;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header.bg-success {
+    background: linear-gradient(135deg, var(--ajoc-primary-color), var(--ajoc-secondary-color)) !important;
+    border: none;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    margin-bottom: 1rem;
+}
+
+.table th {
+    background-color: var(--ajoc-primary-color);
+    color: white;
+    border: none;
+}
+
+.alert h6 {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.h5 {
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+#ajoc_predictionResult {
+    border-top: 1px solid #dee2e6;
+    padding-top: 1rem;
+}
+
+.nav-tabs .nav-link {
+    color: #495057;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    color: #27ae60;
+    font-weight: 600;
+    border-bottom: 3px solid #27ae60;
+}
+
+.chart-container {
+    position: relative;
+}
