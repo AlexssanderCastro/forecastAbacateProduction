@@ -55,3 +55,7 @@ header.bg-success {
 .chart-container {
     position: relative;
 }
+
+.verde{
+    background-color: #27ae60;
+}

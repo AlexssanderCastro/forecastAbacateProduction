@@ -87,7 +87,7 @@
 
             <div class="col-md-8">
                 <div class="card">
-                    <div class="card-header bg-primary text-white">
+                    <div class="card-header bg-success text-white">
                         <h5 class="mb-0">Previsões Futuras</h5>
                     </div>
                     <div class="card-body">
@@ -133,6 +133,13 @@
                                     <i class="fas fa-chart-line"></i> Gráfico
                                 </button>
                             </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="best-polynomial-tab" data-bs-toggle="tab"
+                                    data-bs-target="#best-polynomial-tab-pane" type="button" role="tab"
+                                    aria-controls="best-polynomial-tab-pane" aria-selected="false">
+                                    <i class="fas fa-chart-bar"></i> Melhor polinômio
+                                </button>
+                            </li>
                         </ul>
 
                         <div class="tab-content" id="historicalDataTabsContent">
@@ -159,6 +166,19 @@
                                 tabindex="0">
                                 <div class="chart-container mt-3" style="height: 400px;">
                                     <canvas id="ajoc_historicalChart"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- Aba do Melhor Polinômio -->
+                            <div class="tab-pane fade" id="best-polynomial-tab-pane" role="tabpanel"
+                                aria-labelledby="best-polynomial-tab" tabindex="0">
+                                <div class="mt-3">
+                                    <h4 class="text-center mb-4">Regressão Polinomial Múltipla de grau 4</h4>
+                                    <div class="text-center">
+                                        <img src="img/melhorGráfico.png"
+                                            alt="Melhor Polinômio - Regressão Polinomial Múltipla de grau 4"
+                                            class="img-fluid rounded shadow" style="max-height: 500px;">
+                                    </div>
                                 </div>
                             </div>
                         </div>
